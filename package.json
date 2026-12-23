@@ -1,0 +1,25 @@
+{
+  "name": "tapfin-qa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:api": "playwright test tests/api --project=chromium --trace=retain-on-failure",
+    "test:database": "playwright test tests/database --project=chromium --trace=retain-on-failure",
+    "test:ui": "playwright test tests/ui --project=chromium --trace=retain-on-failure"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.15.0",
+    "ajv": "^8.20.0",
+    "dotenv": "^18.0.10",
+    "pg": "^8.16.0",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,5 @@
+asset_id,org_id,vehicle_type,financed_by
+A1,ORG1,2W,NBFC-1
+A2,ORG1,3W,NBFC-1
+A3,ORG2,2W,BANK-2
+A4,ORG2,4W,BANK-2
